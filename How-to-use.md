@@ -14,6 +14,13 @@ _Options:_
 &nbsp;&nbsp;**filename** : file_name to save data, if not specified default will be used: stat_cac_link.csv  
 Should be added to cron to generate data over time
 
-&nbsp;&nbsp;Example of cron that will an script every minute:  
+* **getBufVsatsOwners.py**  
+    Generates CSV file buffer usage per VSAT, should be run with cronjob to generate data over time  
+    Usage: `python getBufVsatsOwners.py [<filename>]  `    
+_Options:_    
+&nbsp;&nbsp;**filename** : file_name to save data, if not specified default will be used: test.csv    
+Should be added to cron to generate data over time    
+
+**Example of cron that will an script every minute:**   
 &nbsp;&nbsp;`*/1 * * * * /usr/bin/python /root/getHspTeleCacGlobal.py statSDRdata.scv`    
 
